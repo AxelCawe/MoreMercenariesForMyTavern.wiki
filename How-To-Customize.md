@@ -5,6 +5,7 @@
 
 # Handling Errors
 Error logs from this mod will be generated at
+
 `Documents\Mount and Blade II Bannerlord\Configs\ModSettings\MoreMercenariesForMyTavern\error.txt`
 
 # Adding more types of mercenaries to be spawned
@@ -34,7 +35,7 @@ Proceed to copy and paste the "MinorTroops.xml" file and rename it to whatever y
 Delete everything inside and replace it with the following:
 
 > `<?xml version="1.0"?>
-> <ArrayOfCustomMercenaryDataTypeDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+> <ArrayOfCustomMercenaryDataTypeDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><br/>
 >   <CustomMercenaryDataTypeDefinition>
 >     <TroopID>legion_of_the_betrayed_tier_1</TroopID>
 >     <IsGlobalSpawn>false</IsGlobalSpawn>
@@ -43,6 +44,7 @@ Delete everything inside and replace it with the following:
 >     </CultureSpawns>
 >   </CustomMercenaryDataTypeDefinition>
 > </ArrayOfCustomMercenaryDataTypeDefinition>`
+
 
 What the above code does is that it adds "legion_of_the_betrayed_tier_1" which is the in-game troop "Hastati" into the spawning pool of the mod.
 
