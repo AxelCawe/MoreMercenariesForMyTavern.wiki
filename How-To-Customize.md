@@ -30,6 +30,7 @@ Proceed to copy and paste the "MinorTroops.xml" file and rename it to whatever y
 ![image](https://user-images.githubusercontent.com/119555523/206725808-7a9cbb84-7cbd-4e49-bc6d-69196813f192.png)
 
 Delete everything inside and replace it with the following:
+
 `<?xml version="1.0"?>
 <ArrayOfCustomMercenaryDataTypeDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <CustomMercenaryDataTypeDefinition>
@@ -43,7 +44,8 @@ Delete everything inside and replace it with the following:
 
 What the above code does is that it adds "legion_of_the_betrayed_tier_1" which is the in-game troop "Hastati" into the spawning pool of the mod.
 
-Now lets proceed to add "legion_of_the_betrayed_tier_2" which is the in-game troop "Principes". 
+Now lets proceed to add "legion_of_the_betrayed_tier_2" which is the in-game troop "Principes".
+
 `
   <CustomMercenaryDataTypeDefinition>
     <TroopID>legion_of_the_betrayed_tier_2</TroopID>
