@@ -55,5 +55,5 @@ Add the above code such that it looks like this:
 
 And now you have added 2 troops into the spawn pool.
 
-Note that finishing this tutorial will do nothing as the troops "legion_of_the_betrayed_tier_1" and "legion_of_the_betrayed_tier_2" are already in MinorTroops.xml
-You may delete Tutorial.xml file or repurpose it to add your new troops!
+Note that finishing this tutorial will do nothing as the troops "legion_of_the_betrayed_tier_1" and "legion_of_the_betrayed_tier_2" are already in MinorTroops.xml !
+You may delete the Tutorial.xml file or repurpose it to add your new troops!
