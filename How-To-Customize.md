@@ -1,3 +1,5 @@
+
+***
 # Customizing Spawn Pools
 ![image](https://user-images.githubusercontent.com/119555523/206728066-3a320bc9-959a-4980-805b-76aa78a12c42.png)
 
@@ -31,16 +33,16 @@ Proceed to copy and paste the "MinorTroops.xml" file and rename it to whatever y
 
 Delete everything inside and replace it with the following:
 
-`<?xml version="1.0"?>
-<ArrayOfCustomMercenaryDataTypeDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <CustomMercenaryDataTypeDefinition>
-    <TroopID>legion_of_the_betrayed_tier_1</TroopID>
-    <IsGlobalSpawn>false</IsGlobalSpawn>
-    <CultureSpawns>
-      <string>empire</string>
-    </CultureSpawns>
-  </CustomMercenaryDataTypeDefinition>
-</ArrayOfCustomMercenaryDataTypeDefinition>`
+> `<?xml version="1.0"?>
+> <ArrayOfCustomMercenaryDataTypeDefinition xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+>   <CustomMercenaryDataTypeDefinition>
+>     <TroopID>legion_of_the_betrayed_tier_1</TroopID>
+>     <IsGlobalSpawn>false</IsGlobalSpawn>
+>     <CultureSpawns>
+>       <string>empire</string>
+>     </CultureSpawns>
+>   </CustomMercenaryDataTypeDefinition>
+> </ArrayOfCustomMercenaryDataTypeDefinition>`
 
 What the above code does is that it adds "legion_of_the_betrayed_tier_1" which is the in-game troop "Hastati" into the spawning pool of the mod.
 
@@ -65,3 +67,4 @@ And now you have added 2 troops into the spawn pool!
 Note that finishing this tutorial will do nothing as the troops "legion_of_the_betrayed_tier_1" and "legion_of_the_betrayed_tier_2" are already in MinorTroops.xml !
 
 You may delete the Tutorial.xml file or repurpose it to add your new troops!
+***
