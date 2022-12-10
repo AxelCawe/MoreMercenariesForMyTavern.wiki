@@ -52,7 +52,7 @@ What the above code does is that it adds "legion_of_the_betrayed_tier_1" which i
 
 Now lets proceed to add "legion_of_the_betrayed_tier_2" which is the in-game troop "Principes".
 
-`
+```
   <CustomMercenaryDataTypeDefinition>
     <TroopID>legion_of_the_betrayed_tier_2</TroopID>
     <IsGlobalSpawn>false</IsGlobalSpawn>
@@ -60,7 +60,7 @@ Now lets proceed to add "legion_of_the_betrayed_tier_2" which is the in-game tro
       <string>empire</string>
     </CultureSpawns>
   </CustomMercenaryDataTypeDefinition>
-`
+```
 
 Add the above code such that it looks like this:
 
